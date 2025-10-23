@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Caso Ético — Tienda Online</title>
+
+<!-- Fuente moderna y estilo general -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;
+  --bg:#0a0f1f;
+  --card:#111b3a;
+  --accent:#00b4d8;
+  --text:#e0f1ff;
+  --muted:#8ca9d4;
+  --button:#0077ff;
+}
+body{
+  margin:0;
+  padding:2rem;
+  background:linear-gradient(135deg,#000814,#001d3d,#003566);
+  color:var(--text);
+  min-height:100vh;
+  background-attachment:fixed;
+  background-size:cover;
+  overflow-x:hidden;
+}
+main{
+  max-width:900px;
+  margin:auto;
+}
+h1{
+  font-size:1.8rem;
+  color:#90e0ef;
+  text-shadow:0 0 10px rgba(0,200,255,0.5);
+}
+h2{
+  color:#caf0f8;
+  border-left:4px solid var(--accent);
+  padding-left:.6rem;
+}
+.card{
+  background:rgba(17,27,58,0.9);
+  border-radius:16px;
+  padding:1.5rem;
+  margin:1.2rem 0;
+  box-shadow:0 0 25px rgba(0,0,0,0.4), inset 0 0 10px rgba(0,200,255,0.1);
+  backdrop-filter:blur(10px);
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 0 35px rgba(0,200,255,0.3);
+}
+p,li{font-size:1rem;line-height:1.6}
+.row{
+  display:flex;
+  gap:1rem;
+  flex-wrap:wrap;
+  margin-top:1rem;
+}
+button{
+  background:linear-gradient(90deg,#0077ff,#00b4d8);
+  border:0;
+  padding:.7rem 1.2rem;
+  border-radius:10px;
+  color:white;
+  cursor:pointer;
+  font-weight:600;
+  box-shadow:0 0 10px rgba(0,183,255,0.4);
+  transition:all 0.25s ease;
+}
+button:hover{
+  transform:scale(1.07);
+  box-shadow:0 0 20px rgba(0,200,255,0.6);
+}
+.muted{
+  color:var(--muted);
+  font-size:.95rem;
+}
+.hidden{display:none;}
+a{
+  color:#00eaff;
+  text-decoration:none;
+}
+a:hover{text-decoration:underline;}
+img.banner{
+  width:100%;
+  border-radius:14px;
+  margin-bottom:1rem;
+  box-shadow:0 0 20px rgba(0,200,255,0.3);
+  opacity:0.95;
+  transition:opacity 0.3s;
+}
+img.banner:hover{opacity:1;}
+ul,ol{margin-left:1.3rem}
+</style>
+</head>
+
+<body>
+<main>
+
+<section class="card" aria-labelledby="title">
+  <img class="banner" src="https://images.unsplash.com/photo-1556742048-427fed0158b7?auto=format&fit=crop&w=1200&q=60" alt="Tienda online ética">
+  <h1 id="title">🛍️ Caso: Tienda online de ropa — temas éticos</h1>
+  <p class="muted">Mini proyecto para revisar algunos puntos del Código de Ética de la ACM y pensar soluciones sencillas.</p>
+  <div class="row">
+    <button id="show-case">Ver caso</button>
+    <button id="show-dilemmas">Ver dilemas</button>
+    <button id="show-solutions">Ver soluciones</button>
+    <button id="toggle-privacy">Simular consentimiento (OFF)</button>
+  </div>
+</section>
+
+<section id="case" class="card hidden">
+  <img class="banner" src="https://muchosnegociosrentables.com/wp-content/uploads/2020/05/monta-tu-propia-tienda-online.jpg">
+  <h2>Descripción del caso</h2>
+  <p>Imagina que estás haciendo una tienda en línea donde la gente crea su cuenta, compra ropa y recibe sugerencias según lo que ve o compra. El equipo quiere vender más y propone guardar más datos, mostrar anuncios personalizados y hacer todo automático sin avisos largos ni molestos.</p>
+</section>
+
+<section id="dilemmas" class="card hidden">
+  <img class="banner" src="https://cloudfront-us-east-1.images.arcpublishing.com/infobae/4ATKX6N4MRGNZGDREGILYBADJM.jpg">
+  <h2>Dilemas éticos</h2>
+  <ol>
+    <li><strong>Uso de datos sin permiso claro.</strong> Se juntan datos de los usuarios (búsquedas, compras, clics) y se comparten con otras empresas sin explicar bien ni pedir permiso específico.</li>
+    <li><strong>Diseño que engaña al usuario.</strong> Se usan trucos visuales para que la gente compre rápido: temporizadores falsos, botones confusos o formas difíciles de rechazar publicidad.</li>
+    <li><strong>Poca accesibilidad.</strong> La página no tiene texto alternativo en imágenes, el contraste de colores es bajo y no se puede navegar bien con el teclado.</li>
+  </ol>
+</section>
+
+<section id="solutions" class="card hidden">
+  <img class="banner" src="https://blog.socialab.com/wp-content/uploads/2019/02/innovacion-social-resolucion-de-problemas.jpg">
+  <h2>Soluciones propuestas</h2>
+  <div>
+    <h3>🔒 Privacidad y permiso</h3>
+    <p>Poner un aviso de privacidad corto y claro, con opciones separadas para aceptar o no compartir datos. También dejar que el usuario cambie su decisión después.</p>
+  </div>
+  <div>
+    <h3>💡 Transparencia</h3>
+    <p>Agregar una sección tipo “¿Por qué ves esto?” donde se diga qué datos se usaron para las sugerencias y permitir que el usuario desactive esa opción.</p>
+  </div>
+  <div>
+    <h3>🎨 Diseño claro y ético</h3>
+    <p>Evitar temporizadores falsos o botones confusos. Usar textos simples y dar opciones visibles para rechazar ofertas. Enfocarse en la confianza, no solo en vender más.</p>
+  </div>
+</section>
+
+<section id="reflection" class="card hidden">
+  <img class="banner" src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=1200&q=60" alt="Reflexión ética">
+  <h2>Reflexión</h2>
+  <p>Al pensar en estos dilemas entendí que la ética no es solo cumplir reglas, sino cuidar que la tecnología no afecte a otros. Ser ético en diseño ayuda a crear productos más justos y confiables.</p>
+</section>
+
+<script>
+const sections = {
+  case: document.getElementById('case'),
+  dilemmas: document.getElementById('dilemmas'),
+  solutions: document.getElementById('solutions'),
+  reflection: document.getElementById('reflection')
+};
+function hideAll(){Object.values(sections).forEach(s=>s.classList.add('hidden'))}
+document.getElementById('show-case').onclick=()=>{hideAll();sections.case.classList.remove('hidden')}
+document.getElementById('show-dilemmas').onclick=()=>{hideAll();sections.dilemmas.classList.remove('hidden')}
+document.getElementById('show-solutions').onclick=()=>{hideAll();sections.solutions.classList.remove('hidden')}
+
+// Simulación de botón de privacidad
+const privacyBtn=document.getElementById('toggle-privacy');
+let consent=false;
+privacyBtn.onclick=()=>{
+  consent=!consent;
+  privacyBtn.textContent=`Simular consentimiento (${consent?'ON':'OFF'})`;
+  privacyBtn.style.background=consent?'linear-gradient(90deg,#22c55e,#15803d)':'linear-gradient(90deg,#0077ff,#00b4d8)';
+};
+</script>
+
+</main>
+</body>
+</html>
